@@ -1,0 +1,23 @@
+src/serve.rs
+  s_cabb2715299875::t_1f4d6c49dce0bb 11,50-51,54-58,66-67,73-74,76-98,192-202,303-310
+src/site.rs
+  s_cabb2715299875::t_74d1f8b2976716 780-782,784,787-789,791,793-794,797-821,826-831,839-844,856
+tests/build.rs
+  s_cabb2715299875::t_702caeae41b392 325-369
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0c1b858a7cf7303ead023d32d2cacb9f24a55320",
+  "prompts": {},
+  "sessions": {
+    "s_cabb2715299875": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4a6af2a8-d2cb-4c52-834a-2b6e632d8d65",
+        "model": "unknown"
+      },
+      "human_author": "Graham Brooks <graham@grahambrooks.com>"
+    }
+  }
+}
