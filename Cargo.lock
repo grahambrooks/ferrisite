@@ -588,7 +588,6 @@ dependencies = [
  "serde_yaml",
  "syntect",
  "tempfile",
- "thiserror",
  "toml",
  "ttf-parser",
  "typst-assets",
